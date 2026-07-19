@@ -1,0 +1,13 @@
+.env
+*.log
+coverage.out
+coverage.html
+*.test
+*.out
+*.exe
+bin/
+dist/
+tmp/
+.idea/
+.vscode/
+.claude/settings.local.json
