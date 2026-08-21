@@ -1,0 +1,17 @@
+{
+  "name": "LogiTrack",
+  "install": "bash .cursor/install.sh",
+  "start": "bash .cursor/start.sh",
+  "terminals": [
+    {
+      "name": "server",
+      "command": "go run ./cmd/server"
+    }
+  ],
+  "ports": [
+    {
+      "name": "http",
+      "port": 8080
+    }
+  ]
+}
